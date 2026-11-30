@@ -10,7 +10,8 @@
 </p>
 
 ---
-[🌐 Visit Live Website]([🌐 Visit Live Website](https://gachhghar-grow-your-own-paradise.ai.studio))
+([🌐 Visit Live Website](https://terra-nova-the-living-world.ai.studio)
+([Preview link](https://ai.studio/apps/2d296940-7ac5-40bc-a31f-969f05aa358d)
 
 ## 🌎 About The Project
 
