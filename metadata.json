@@ -1,0 +1,8 @@
+{
+  "name": "Terra Nova: The Living World",
+  "description": "AI-powered geospatial exploration, geological intelligence, interactive 3D Earth globe, and climate risk prediction platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
